@@ -185,5 +185,19 @@
       "Check out our new page for the EGPA 2027 Conference in Budapest more information and updates."
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "faa3a77df0544c62",
+    "sourceId": "icpp",
+    "organizer": "IPPA / ICPP",
+    "url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29",
+    "observedAt": "2026-12-01T19:29:13+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "Call for panels 3rd September 2026 - 26th October 2026 Closed",
+      "Evaluate panels 27th October 2026 - 16th November 2026 Closed",
+      "Call for papers 17th November 2026 - 29th January 2027 Ongoing"
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
