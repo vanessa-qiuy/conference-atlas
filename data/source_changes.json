@@ -211,5 +211,29 @@
       "Activities and Events 2027 Annual Conference Past Conferences Past Award Winners International Symposiums Symposium on Public Policy for Nonprofits"
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "1515e2396ae6799a",
+    "sourceId": "ecpr",
+    "organizer": "ECPR",
+    "url": "https://ecpr.eu/Events/373",
+    "observedAt": "2026-12-05T10:51:42+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "The Call for Panels and Papers is open Submit your proposal by 8 January 2027."
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "0abd4e69df351a6a",
+    "sourceId": "egpa",
+    "organizer": "EGPA / IIAS",
+    "url": "https://www.iias-iisa.org/egpa/",
+    "observedAt": "2026-12-05T10:51:42+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "Fri, 04 December 2026, 22:44"
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
