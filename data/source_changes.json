@@ -235,5 +235,17 @@
       "Fri, 04 December 2026, 22:44"
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "3c98de433e88fb6d",
+    "sourceId": "appam",
+    "organizer": "APPAM",
+    "url": "https://www.appam.org/fall-conference/",
+    "observedAt": "2026-12-10T16:57:23+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "2028 Fall Research Conference November 9 – 11, 2028,  Grand Hyatt & Marriott Metro Center, Washington, DC"
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
