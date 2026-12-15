@@ -5,7 +5,16 @@
     "previous": "2027-01-29",
     "observed": "2026-10-26",
     "officialSource": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-15",
+    "decision": "manual review (change >45 days)"
+  },
+  {
+    "conferenceId": "ecpr-gc-2027",
+    "field": "deadline:Section",
+    "previous": "2026-11-09",
+    "observed": "2027-01-08",
+    "officialSource": "https://ecpr.eu/Events/Event/Content?EventID=373&ID=1710",
+    "checkedAt": "2026-12-15",
     "decision": "manual review (change >45 days)"
   }
 ]
