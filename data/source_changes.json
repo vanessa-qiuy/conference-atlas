@@ -261,5 +261,18 @@
       "Join the 43rd IAEE North American Conference in Montréal, Canada, on 24–27 October 2027 to explore energy demand, emissions, geopolitics and technological change."
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "c868ee5db3202cfb",
+    "sourceId": "iaee",
+    "organizer": "IAEE",
+    "url": "https://iaee.org/events",
+    "observedAt": "2026-12-16T13:32:53+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "IEA World Energy Outlook 2026 - Webinar",
+      "Join BIEE and IAEE on 20 January 2027 for a free webinar on the IEA World Energy Outlook 2026, featuring IEA experts and a live Q&A."
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
