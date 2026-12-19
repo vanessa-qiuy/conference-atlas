@@ -274,5 +274,17 @@
       "Join BIEE and IAEE on 20 January 2027 for a free webinar on the IEA World Energy Outlook 2026, featuring IEA experts and a live Q&A."
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "d6b8980d95ef45e4",
+    "sourceId": "egpa",
+    "organizer": "EGPA / IIAS",
+    "url": "https://www.iias-iisa.org/egpa/",
+    "observedAt": "2026-12-19T08:00:58+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "Fri, 18 December 2026, 19:40"
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
