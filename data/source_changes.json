@@ -286,5 +286,18 @@
       "Fri, 18 December 2026, 19:40"
     ],
     "note": "Changes are NOT published to the conference database automatically."
+  },
+  {
+    "changeId": "638edd290fb82926",
+    "sourceId": "egpa",
+    "organizer": "EGPA / IIAS",
+    "url": "https://www.iias-iisa.org/egpa/",
+    "observedAt": "2026-12-20T08:18:36+00:00",
+    "status": "needs_manual_review",
+    "newPassages": [
+      "Sat, 19 December 2026, 21:05",
+      "Call for Participation: Trans-European Dialogue 2027 in Lisbon"
+    ],
+    "note": "Changes are NOT published to the conference database automatically."
   }
 ]
