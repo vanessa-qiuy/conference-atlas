@@ -208,5 +208,12 @@
     "url": "https://www.iias-iisa.org/egpa-2027-conference-budapest/",
     "discoveredFrom": "https://www.iias-iisa.org/egpa/",
     "status": "unverified candidate"
+  },
+  {
+    "name": "Plenary Session",
+    "year": 2027,
+    "url": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/plenarySession/29",
+    "discoveredFrom": "https://www.ippapublicpolicy.org/conference/icpp8-rennes-2027/29",
+    "status": "unverified candidate"
   }
 ]
